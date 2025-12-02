@@ -1,0 +1,20 @@
+running build_ext
+cythoning dyn_cython.pyx to dyn_cython.c
+/scratch/st1607fu/miniconda3/envs/nvgpu/lib/python3.10/site-packages/Cython/Compiler/Main.py:369: FutureWarning: Cython directive 'language_level' not set, using 2 for now (Py2). This will change in a later release! File: /bee/x00/scratch/st1607fu/TFE_jax4/TFE_jax4/core/dyn_cython.pyx
+  tree = Parsing.p_module(s, pxd, full_module_name)
+building 'dyn_cython' extension
+gcc -pthread -B /scratch/st1607fu/miniconda3/envs/nvgpu/compiler_compat -Wno-unused-result -Wsign-compare -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem /scratch/st1607fu/miniconda3/envs/nvgpu/include -fPIC -O2 -isystem /scratch/st1607fu/miniconda3/envs/nvgpu/include -fPIC -I/scratch/st1607fu/miniconda3/envs/nvgpu/lib/python3.10/site-packages/numpy/core/include -I/scratch/st1607fu/miniconda3/envs/nvgpu/include/python3.10 -c dyn_cython.c -o build/temp.linux-x86_64-cpython-310/dyn_cython.o -ffast-math -fopenmp
+In file included from /scratch/st1607fu/miniconda3/envs/nvgpu/lib/python3.10/site-packages/numpy/core/include/numpy/ndarraytypes.h:1969,
+                 from /scratch/st1607fu/miniconda3/envs/nvgpu/lib/python3.10/site-packages/numpy/core/include/numpy/ndarrayobject.h:12,
+                 from /scratch/st1607fu/miniconda3/envs/nvgpu/lib/python3.10/site-packages/numpy/core/include/numpy/arrayobject.h:4,
+                 from dyn_cython.c:746:
+/scratch/st1607fu/miniconda3/envs/nvgpu/lib/python3.10/site-packages/numpy/core/include/numpy/npy_1_7_deprecated_api.h:17:2: warning: #warning "Using deprecated NumPy API, disable it with " "#define NPY_NO_DEPRECATED_API NPY_1_7_API_VERSION" [-Wcpp]
+   17 | #warning "Using deprecated NumPy API, disable it with " \
+      |  ^~~~~~~
+dyn_cython.c:12496:12: warning: '__pyx_f_10dyn_cython_cround' defined but not used [-Wunused-function]
+12496 | static int __pyx_f_10dyn_cython_cround(double __pyx_v_a, double __pyx_v_b, __pyx_t_double_complex __pyx_v_c, double __pyx_v_d, double __pyx_v_e) {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+dyn_cython.c:12423:12: warning: '__pyx_f_10dyn_cython_cround_old' defined but not used [-Wunused-function]
+12423 | static int __pyx_f_10dyn_cython_cround_old(double __pyx_v_a, double __pyx_v_b, double __pyx_v_precision) {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -pthread -B /scratch/st1607fu/miniconda3/envs/nvgpu/compiler_compat -shared -Wl,--allow-shlib-undefined -Wl,-rpath,/scratch/st1607fu/miniconda3/envs/nvgpu/lib -Wl,-rpath-link,/scratch/st1607fu/miniconda3/envs/nvgpu/lib -L/scratch/st1607fu/miniconda3/envs/nvgpu/lib -Wl,--allow-shlib-undefined -Wl,-rpath,/scratch/st1607fu/miniconda3/envs/nvgpu/lib -Wl,-rpath-link,/scratch/st1607fu/miniconda3/envs/nvgpu/lib -L/scratch/st1607fu/miniconda3/envs/nvgpu/lib build/temp.linux-x86_64-cpython-310/dyn_cython.o -o /bee/x00/scratch/st1607fu/TFE_jax4/TFE_jax4/core/dyn_cython.cpython-310-x86_64-linux-gnu.so -fopenmp
